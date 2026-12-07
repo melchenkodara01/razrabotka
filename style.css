@@ -1,0 +1,364 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Nunito', sans-serif;
+    background-color: #cadfca; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.card {
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: row;
+    max-width: 1050px;
+    width: 100%;
+    border-radius: 30px;
+    overflow: hidden;
+    box-shadow: 0 20px 50px rgba(10, 50, 30, 0.25); 
+    transition: transform 0.3s ease;
+    border: 1px solid #e0e8e0;
+    min-height: 500px;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card-content {
+    padding: 60px 70px;
+    flex: 1.3;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.card-image {
+    flex: 0.7;
+    background-color: #1b4332; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+}
+
+.avatar {
+    width: 260px;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 20px;
+    border: 8px solid #d8f3dc; 
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+    transform: rotate(3deg);
+    transition: transform 0.3s ease;
+}
+
+.avatar:hover {
+    transform: rotate(0deg) scale(1.02);
+}
+
+h1 {
+    font-size: 42px;
+    color: #1b4332; 
+    margin-bottom: 8px;
+    font-weight: 800;
+}
+
+h2 {
+    font-size: 20px;
+    color: #2d6a4f; 
+    font-weight: 600;
+    margin-bottom: 25px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+}
+
+.description {
+    font-size: 17px;
+    color: #40514e; 
+    line-height: 1.7;
+    margin-bottom: 40px;
+}
+
+.buttons-group {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 35px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 14px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    text-align: center;
+}
+
+.primary-btn {
+    background-color: #1b4332;
+    color: #ffffff;
+    box-shadow: 0 5px 18px rgba(27, 67, 50, 0.3);
+}
+
+.primary-btn:hover {
+    background-color: #081c15;
+    box-shadow: 0 8px 25px rgba(8, 28, 21, 0.4);
+    transform: translateY(-2px);
+}
+
+.secondary-btn {
+    background-color: #d8f3dc;
+    color: #1b4332;
+    border: 2px solid #b7e4c7;
+}
+
+.secondary-btn:hover {
+    background-color: #b7e4c7;
+}
+
+.socials {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.socials a {
+    color: #74c69d;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600;
+    transition: color 0.2s;
+}
+
+.socials a:hover {
+    color: #1b4332;
+}
+
+.separator {
+    color: #b7e4c7;
+    font-size: 14px;
+}
+/* Контейнер для ссылок */
+.social-links {
+    display: flex;
+    gap: 20px;
+    margin-top: 30px;
+    font-family: 'Nunito', sans-serif;
+}
+
+/* Настройка выпадающего списка */
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+/* Сам текст (GitHub, Telegram) */
+.drop-btn {
+    color: #2d6a4f; /* Темно-зеленый, как у тебя */
+    font-weight: bold;
+    font-size: 1.1em;
+    cursor: pointer;
+    padding-bottom: 5px;
+    border-bottom: 2px solid transparent;
+    transition: 0.3s;
+}
+
+/* При наведении на текст, он подчеркивается */
+.dropdown:hover .drop-btn {
+    border-bottom: 2px solid #2d6a4f;
+}
+
+/* Выпадающее окошко (скрыто по умолчанию) */
+.drop-content {
+    display: none;
+    position: absolute;
+    background-color: #ffffff;
+    min-width: 180px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+    border-radius: 10px;
+    z-index: 1;
+    top: 100%;
+    left: 0;
+    overflow: hidden;
+    border: 1px solid #d8f3dc;
+}
+/* Контейнер для ссылок: выстраиваем в ряд по центру */
+.social-links {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start; /* Или center, если нужно по центру */
+    gap: 15px; /* Расстояние между ссылками и палочками */
+    margin-top: 30px;
+    font-family: 'Nunito', sans-serif; /* Тот самый шрифт с первой страницы */
+}
+
+/* Стиль самой ссылки */
+.social-links a {
+    text-decoration: none;
+    color: #2d6a4f; /* Темно-зеленый цвет, как на скриншоте */
+    font-weight: 600; /* Чуть жирнее */
+    font-size: 1.1em;
+    transition: all 0.3s ease;
+}
+
+/* Эффект при наведении: становится чуть ярче */
+.social-links a:hover {
+    color: #1b4332;
+    text-decoration: underline;
+    text-underline-offset: 4px; /* Аккуратный отступ подчеркивания */
+}
+
+/* Сами палочки-разделители */
+.separator {
+    color: #95d5b2; /* Светло-мятный цвет для палочек */
+    font-weight: 300;
+    font-size: 1.2em;
+    user-select: none; /* Чтобы палочки нельзя было выделить мышкой */
+}
+/* Ссылка внутри окошка */
+.drop-content a {
+    color: #1b4332;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    font-size: 0.9em;
+    transition: 0.2s;
+}
+
+/* При наведении на ссылку в окошке она подсвечивается */
+.drop-content a:hover {
+    background-color: #d8f3dc;
+    color: #1b4332;
+}
+
+/* Показываем окошко при наведении на контейнер */
+.dropdown:hover .drop-content {
+    display: block;
+    animation: fadeIn 0.3s ease;
+}
+
+/* Анимация плавного появления */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 900px) {
+    .card {
+        flex-direction: column-reverse;
+        max-width: 500px;
+    }
+    .card-content {
+        padding: 40px 30px;
+        text-align: center;
+    }
+    .buttons-group {
+        justify-content: center;
+        flex-direction: column;
+    }
+    .socials {
+        justify-content: center;
+    }
+}
+/* Стили для модального окна "Связаться со мной" */
+.modal {
+    display: none; /* Скрыто по умолчанию */
+    position: fixed;
+    z-index: 100;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(27, 67, 50, 0.8); /* Темно-зеленый полупрозрачный фон */
+    backdrop-filter: blur(5px); /* Легкое размытие фона */
+}
+
+.modal-content {
+    background-color: #d8f3dc;
+    margin: 10% auto;
+    padding: 40px;
+    border-radius: 20px;
+    width: 90%;
+    max-width: 450px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+    position: relative;
+    text-align: center;
+    animation: slideDown 0.4s ease;
+}
+
+@keyframes slideDown {
+    from { transform: translateY(-50px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+.close-btn {
+    color: #1b4332;
+    position: absolute;
+    top: 15px;
+    right: 25px;
+    font-size: 35px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.close-btn:hover {
+    color: #d9534f;
+    transform: scale(1.2);
+}
+
+.modal-content h2 {
+    color: #1b4332;
+    margin-bottom: 10px;
+    font-size: 2em;
+}
+
+.modal-content p {
+    color: #40514e;
+    margin-bottom: 30px;
+}
+
+.contact-links {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-item {
+    display: flex;
+    flex-direction: column;
+    background-color: #ffffff;
+    padding: 15px;
+    border-radius: 15px;
+    text-decoration: none;
+    color: #1b4332;
+    border-left: 5px solid #2d6a4f;
+    transition: 0.3s;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.contact-item:hover {
+    transform: translateX(5px);
+    background-color: #e8f5e9;
+    box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+}
+
+.contact-item strong {
+    font-size: 1.1em;
+    color: #2d6a4f;
+    margin-bottom: 5px;
+}
+
+.contact-item span {
+    font-size: 0.95em;
+}

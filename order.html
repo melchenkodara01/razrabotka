@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Оформление заявки</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800;900&display=swap" rel="stylesheet">
+    <style>
+        body { 
+            background-color: #1b4332; 
+            font-family: 'Nunito', sans-serif; 
+            margin: 0; 
+            padding: 0; 
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        
+        .form-container {
+            background-color: #d8f3dc; /* Мятный фон формы */
+            padding: 40px 50px;
+            border-radius: 20px;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+            width: 90%;
+            max-width: 600px;
+            position: relative;
+        }
+
+               .back-btn { 
+            display: inline-block; 
+            text-decoration: none; 
+            background-color: #d8f3dc; 
+            color: #1b4332; 
+            padding: 10px 25px; 
+            border-radius: 30px; 
+            font-weight: bold; 
+            margin-bottom: 40px; 
+            transition: all 0.3s ease; /* Плавный переход для всех свойств */
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+     
+        .back-btn:hover { 
+            background-color: #b7e4c7; 
+            transform: scale(1.08); /* Увеличение на 8% */
+            box-shadow: 0 8px 15px rgba(0,0,0,0.2); 
+        }
+
+        h1 {
+            color: #1b4332;
+            margin-top: 0;
+            text-align: center;
+            font-size: 2em;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #2d6a4f;
+            margin-bottom: 30px;
+            font-size: 1.1em;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            color: #1b4332;
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+
+        .form-group input, 
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px 15px;
+            border: 2px solid #95d5b2;
+            border-radius: 10px;
+            font-size: 1em;
+            box-sizing: border-box; /* Чтобы padding не расширял поле */
+            transition: 0.3s;
+            background-color: #ffffff;
+            font-family: inherit;
+        }
+
+        .form-group input:focus, 
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #2d6a4f;
+            box-shadow: 0 0 8px rgba(45, 106, 79, 0.3);
+        }
+
+        .submit-btn {
+            width: 100%;
+            background-color: #2d6a4f;
+            color: white;
+            border: none;
+            padding: 15px;
+            font-size: 1.2em;
+            font-weight: bold;
+            border-radius: 30px;
+            cursor: pointer;
+            transition: all 0.3s ease-in-out;
+            margin-top: 10px;
+        }
+
+        .submit-btn:hover {
+            background-color: #1b4332;
+            transform: translateY(-3px) scale(1.02);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+
+        @media (max-width: 600px) {
+            .form-container { padding: 30px 20px; }
+            h1 { font-size: 1.5em; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="form-container">
+        <!-- Кнопка возврата назад -->
+        <a href="javascript:history.back()" class="back-btn">← Вернуться назад</a>
+
+        <h1>Оформление заявки</h1>
+        <p class="subtitle">Заполните форму, и я свяжусь с вами в течение дня для обсуждения деталей.</p>
+
+        <form action="https://formspree.io/f/xkjbnoyy" method="POST">
+            
+            <!-- Поле ФИО -->
+            <div class="form-group">
+                <label for="name">Ваше ФИО</label>
+                <input type="text" id="name" name="name" placeholder="Иванов Иван Иванович" required>
+            </div>
+
+            <!-- Поле Почта -->
+            <div class="form-group">
+                <label for="email">Электронная почта</label>
+                <input type="email" id="email" name="email" placeholder="example@mail.ru" required>
+            </div>
+
+            <!-- Поле Телеграм -->
+            <div class="form-group">
+                <label for="telegram">Ник в Telegram</label>
+                <input type="text" id="telegram" name="telegram" placeholder="@your_nickname" required>
+            </div>
+
+            <!-- Выбор услуги -->
+            <div class="form-group">
+                <label for="service">Какая услуга вас интересует?</label>
+                <select id="service" name="service">
+                    <option value="uiux">UI/UX Дизайн</option>
+                    <option value="webdev">Веб-разработка</option>
+                    <option value="database">Базы данных</option>
+                </select>
+            </div>
+
+            <!-- Комментарий (необязательно) -->
+            <div class="form-group">
+                <label for="message">Краткое описание проекта (необязательно)</label>
+                <textarea id="message" name="message" rows="4" placeholder="Например: нужен лендинг для студии маникюра..."></textarea>
+            </div>
+
+           <button type="submit" class="submit-btn">Отправить заявку</button>
+        </form>
+    </div>
+<script>
+    // Этот скрипт читает ссылку и автоматически выбирает нужную услугу в списке
+    const urlParams = new URLSearchParams(window.location.search);
+    const service = urlParams.get('service');
+    if (service) {
+        document.getElementById('service').value = service;
+    }
+</script>
+</body>
+</html>

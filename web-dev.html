@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Веб-разработка | Услуги</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800;900&display=swap" rel="stylesheet">
+    <style>
+        body { background-color: #1b4332;  font-family: 'Nunito', sans-serif; margin: 0; padding: 0; }
+        .container { max-width: 1000px; margin: 0 auto; padding: 40px 20px; }
+        
+               .back-btn { 
+            display: inline-block; 
+            text-decoration: none; 
+            background-color: #d8f3dc; 
+            color: #1b4332; 
+            padding: 10px 25px; 
+            border-radius: 30px; 
+            font-weight: bold; 
+            margin-bottom: 40px; 
+            transition: all 0.3s ease; /* Плавный переход для всех свойств */
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        .back-btn:hover { 
+            background-color: #b7e4c7; 
+            transform: scale(1.08); /* Увеличение на 8% */
+            box-shadow: 0 8px 15px rgba(0,0,0,0.2); 
+        }
+        
+        .hero { text-align: center; margin-bottom: 50px; }
+        .hero h1 { color: #d8f3dc; font-size: 3em; margin-bottom: 10px; }
+        .hero p { color: #95d5b2; font-size: 1.2em; max-width: 700px; margin: 0 auto; line-height: 1.5; }
+        
+        /* --- БОЛЬШИЕ БЛОКИ (МЯТНЫЕ) --- */
+        .service-block { 
+            background: #d8f3dc; /* Мятный фон */
+            border-radius: 20px; 
+            padding: 40px; 
+            margin-bottom: 30px; 
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2); 
+        }
+        
+        .service-block h2 { 
+            color: #1b4332; 
+            border-bottom: 3px solid #95d5b2; 
+            padding-bottom: 10px; 
+            display: inline-block; 
+            margin-top: 0; 
+        }
+        
+        .service-block p, .service-block li { font-size: 1.1em; line-height: 1.6; color: #1b4332; }
+        
+        /* Списки с галочками */
+        .list-check { list-style: none; padding: 0; margin: 0; }
+        .list-check li { position: relative; padding-left: 30px; margin-bottom: 15px; font-weight: bold; }
+        .list-check li::before { content: '~' ;position: absolute; left: 0; top: 0; }
+
+        /* Стек технологий (белые плашки) */
+        .tech-stack { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 20px; }
+        .tech-item { 
+            background: #ffffff; /* Белый фон */
+            padding: 10px 20px; 
+            border-radius: 10px; 
+            font-weight: bold; 
+            color: #1b4332;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+            border-left: 4px solid #2d6a4f;
+        }
+
+        .cta-box { text-align: center; margin-top: 50px; background: #2d6a4f; color: white; padding: 40px; border-radius: 20px; border: 2px dashed #95d5b2; }
+        .cta-btn { display: inline-block; background: #d8f3dc; color: #1b4332; padding: 15px 40px; border-radius: 30px; font-weight: bold; font-size: 1.2em; text-decoration: none; margin-top: 20px; transition: 0.3s; }
+        .cta-btn:hover { background: white; transform: scale(1.05); }
+        
+        @media (max-width: 768px) { .hero h1 { font-size: 2em; } }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <a href="achievements.html" class="back-btn">← Назад на главную</a>
+        
+        <div class="hero">
+            <h1>Веб-разработка</h1>
+            
+        </div>
+
+        <div class="service-block">
+            <h2>Что вы получите?</h2>
+            <ul class="list-check">
+                <li>Адаптивную верстку (идеально на любом устройстве).</li>
+                <li>Высокую скорость загрузки (благодаря чистому коду).</li>
+                <li>Современные анимации и микро-взаимодействия.</li>
+                <li>Удобную админ-панель для самостоятельного управления контентом.</li>
+                <li>SEO-оптимизированную структуру для поисковых систем.</li>
+            </ul>
+        </div>
+
+        <div class="service-block">
+            <h2>Мой стек технологий</h2>
+            <p>Я использую только актуальные инструменты, которые гарантируют стабильность работы вашего сайта в будущем:</p>
+            <div class="tech-stack">
+                <div class="tech-item">HTML5</div>
+                <div class="tech-item">CSS3 (Grid / Flexbox)</div>
+                <div class="tech-item">JavaScript</div>
+                <div class="tech-item">Python</div>
+                <div class="tech-item">Git</div>
+            </div>
+        </div>
+
+        <div class="cta-box">
+            <h2>Нужен сайт, который приносит клиентов?</h2>
+            <p>Оставьте заявку, и я подготовлю смету и предложу лучшие решения для вашего бизнеса.</p>
+           <a href="order.html?service=webdev" class="cta-btn">Обсудить проект</a>
+        </div>
+    </div>
+</body>
+</html>

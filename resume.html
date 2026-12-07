@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Резюме | Дарья</title>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800;900&display=swap" rel="stylesheet">
+    <style>
+        body { background-color: #1b4332; font-family: 'Nunito', sans-serif; margin: 0; padding: 40px 20px; color: #1b4332; }
+        .container { max-width: 800px; margin: 0 auto; }
+        
+        .back-btn { display: inline-block; text-decoration: none; background-color: #d8f3dc; color: #1b4332; padding: 10px 25px; border-radius: 30px; font-weight: bold; margin-bottom: 20px; transition: all 0.3s ease; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+        .back-btn:hover { background-color: #b7e4c7; transform: scale(1.08); box-shadow: 0 8px 15px rgba(0,0,0,0.2); }
+
+        .resume-paper {
+            background-color: #ffffff;
+            border-radius: 20px;
+            padding: 50px;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+        }
+
+        h1 { font-size: 2.5em; margin-top: 0; margin-bottom: 5px; color: #1b4332; text-align: center; }
+        .subtitle { text-align: center; color: #2d6a4f; font-size: 1.2em; font-weight: 600; margin-bottom: 40px; }
+
+        .section-title {
+            color: #1b4332;
+            border-bottom: 3px solid #d8f3dc;
+            padding-bottom: 8px;
+            margin-top: 30px;
+            margin-bottom: 20px;
+            font-size: 1.4em;
+        }
+
+        .resume-item { margin-bottom: 20px; }
+        .resume-item h3 { margin: 0 0 5px 0; color: #2d6a4f; font-size: 1.1em; }
+        .resume-item p { margin: 0; line-height: 1.6; color: #40514e; }
+        .resume-item .date { font-size: 0.9em; color: #74c69d; font-weight: bold; margin-bottom: 5px; display: block; }
+
+        .skills-list { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 10px; }
+        .skill-tag { background: #d8f3dc; padding: 8px 15px; border-radius: 20px; font-weight: bold; font-size: 0.9em; }
+
+        @media (max-width: 600px) {
+            .resume-paper { padding: 30px 20px; }
+            h1 { font-size: 2em; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <a href="index.html" class="back-btn">← На главную</a>
+
+        <div class="resume-paper">
+            <h1>Дарья</h1>
+            <p class="subtitle">Веб-разработчик & UI/UX Дизайнер</p>
+
+            <h2 class="section-title">Обо мне</h2>
+            <p style="line-height: 1.6; color: #40514e;">
+                Специализируюсь на создании современных, быстрых и удобных веб-интерфейсов. 
+                Совмещаю навыки визуального дизайна и фронтенд-разработки для создания 
+                целостных цифровых продуктов. Внимательна к деталям и ориентирована на результат.
+            </p>
+
+            <h2 class="section-title">Опыт и Проекты</h2>
+            
+            <div class="resume-item">
+                <h3>Веб-разработчик (Freelance)</h3>
+                <p>Разработка адаптивных лендингов и сайтов-визиток под ключ. 
+                Верстка по макетам Figma, интеграция анимаций, подключение форм обратной связи.</p>
+            </div>
+
+            <div class="resume-item">
+                <h3>UI/UX Дизайнер</h3>
+                <p>Создание кликабельных прототипов и дизайн-макетов для мобильных приложений и веб-сервисов. 
+                Проведение анализа конкурентов и проектирование пользовательских путей (User Journey).</p>
+            </div>
+
+            <h2 class="section-title">Навыки</h2>
+            <div class="skills-list">
+                <span class="skill-tag">HTML5 / CSS3</span>
+                <span class="skill-tag">JavaScript (DOM)</span>
+                <span class="skill-tag">Flexbox / Grid</span>
+                <span class="skill-tag">Figma</span>
+                <span class="skill-tag">Адаптивная верстка</span>
+                <span class="skill-tag">SQL / Базы данных</span>
+                <span class="skill-tag">Git</span>
+            </div>
+
+            <h2 class="section-title">Контакты</h2>
+            <p style="line-height: 1.6;">
+                <strong>Telegram:</strong> @dashamlc<br>
+                <strong>Email:</strong> melchenkodara222@gmail.com
+            </p>
+        </div>
+    </div>
+</body>
+</html>

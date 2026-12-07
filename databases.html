@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Базы данных | Услуги</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800;900&display=swap" rel="stylesheet">
+    <style>
+        body { background-color: #1b4332;  font-family: 'Nunito', sans-serif; margin: 0; padding: 0; }
+        .container { max-width: 1000px; margin: 0 auto; padding: 40px 20px; }
+        
+                .back-btn { 
+            display: inline-block; 
+            text-decoration: none; 
+            background-color: #d8f3dc; 
+            color: #1b4332; 
+            padding: 10px 25px; 
+            border-radius: 30px; 
+            font-weight: bold; 
+            margin-bottom: 40px; 
+            transition: all 0.3s ease; /* Плавный переход для всех свойств */
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+                .back-btn:hover { 
+            background-color: #b7e4c7; 
+            transform: scale(1.08); /* Увеличение на 8% */
+            box-shadow: 0 8px 15px rgba(0,0,0,0.2); 
+        }
+        
+        .hero { text-align: center; margin-bottom: 50px; }
+        .hero h1 { color: #d8f3dc; font-size: 3em; margin-bottom: 10px; }
+        .hero p { color: #95d5b2; font-size: 1.2em; max-width: 700px; margin: 0 auto; line-height: 1.5; }
+        
+        /* --- БОЛЬШИЕ БЛОКИ (МЯТНЫЕ) --- */
+        .service-block { 
+            background: #d8f3dc; /* Мятный фон */
+            border-radius: 20px; 
+            padding: 40px; 
+            margin-bottom: 30px; 
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2); 
+        }
+        
+        .service-block h2 { 
+            color: #1b4332; 
+            border-bottom: 3px solid #95d5b2; 
+            padding-bottom: 10px; 
+            display: inline-block; 
+            margin-top: 0; 
+        }
+        
+        .service-block p, .service-block li { font-size: 1.1em; line-height: 1.6; color: #1b4332; }
+        
+        /* --- МАЛЕНЬКИЙ БЛОК С КОДОМ (БЕЛЫЙ) --- */
+        .example-schema { 
+            background: #ffffff; /* Белый фон */
+            padding: 25px; 
+            border-radius: 15px; 
+            font-family: 'Courier New', Courier, monospace; 
+            color: #1b4332; 
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+            border-left: 5px solid #2d6a4f; 
+            margin-top: 20px; 
+        }
+        
+        .example-schema strong { color: #2d6a4f; }
+
+        .cta-box { text-align: center; margin-top: 50px; background: #2d6a4f; color: white; padding: 40px; border-radius: 20px; border: 2px dashed #95d5b2; }
+        .cta-btn { display: inline-block; background: #d8f3dc; color: #1b4332; padding: 15px 40px; border-radius: 30px; font-weight: bold; font-size: 1.2em; text-decoration: none; margin-top: 20px; transition: 0.3s; }
+        .cta-btn:hover { background: white; transform: scale(1.05); }
+        
+        @media (max-width: 768px) { .hero h1 { font-size: 2em; } }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <a href="achievements.html" class="back-btn">← Назад на главную</a>
+        
+        <div class="hero">
+            <h1>Базы данных</h1>
+                   </div>
+
+        <div class="service-block">
+            <h2>Почему это важно для вашего бизнеса?</h2>
+            <p>Плохо спроектированная база данных - это как фундамент с трещинами. Со временем сайт начнет «тормозить», данные будут теряться, а исправление ошибок обойдется в разы дороже. Я создаю структуры, которые работают как швейцарские часы.</p>
+            <ul>
+                <li><strong>Оптимизация:</strong> Запросы выполняются за миллисекунды даже при миллионах записей.</li>
+                <li><strong>Безопасность:</strong> Защита от SQL-инъекций и потери данных.</li>
+                <li><strong>Масштабируемость:</strong> База легко расширяется по мере роста вашего проекта.</li>
+            </ul>
+        </div>
+
+        <div class="service-block">
+            <h2>Пример структуры данных</h2>
+            <p>Я всегда начинаю с построения ER-диаграмм (сущность-связь), чтобы наглядно показать, как будут взаимодействовать таблицы.</p>
+            
+            <div class="example-schema">
+                <p><strong>Таблица "Пользователи" (Users)</strong><br>
+                id (INT) | name (VARCHAR) | email (VARCHAR) | created_at (DATETIME)</p>
+                <p><strong>Таблица "Заказы" (Orders)</strong><br>
+                id (INT) | user_id (INT) | amount (DECIMAL) | status (VARCHAR)</p>
+                <p>↳ Связь: <em>Один ко многим (One-to-Many)</em>. У одного пользователя может быть много заказов.</p>
+            </div>
+        </div>
+
+        <div class="cta-box">
+            <h2>Вашему проекту нужна надежная база?</h2>
+            <p>Помогу спроектировать БД с нуля или оптимизировать текущую для ускорения работы.</p>
+           <a href="order.html?service=database" class="cta-btn">Получить консультацию</a>
+        </div>
+    </div>
+</body>
+</html>

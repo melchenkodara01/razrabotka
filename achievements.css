@@ -1,0 +1,206 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Nunito', sans-serif;
+    background-color: #cadfca;
+}
+
+.achievements-section {
+    width: 100%;
+    min-height: 100vh;
+    background-color: #1b4332;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 20px;
+}
+
+.achievements-container {
+    max-width: 1200px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Овал с текстом «Мои достижения» */
+.section-title {
+    /* Цвет текста сделан под цвет общего фона секции */
+    color: #1b4332;
+    font-family: 'Nunito', sans-serif;
+    font-size: 38px;
+    font-weight: 800;
+    margin-bottom: 50px;
+    text-align: center;
+    letter-spacing: normal;
+    text-transform: none;
+    
+    /* Создание овала нужного мятного цвета (как верх блоков) */
+    background-color: #e8f5e9;
+    padding: 16px 45px;
+    border-radius: 50px; /* Делает форму элемента овальной/капсульной */
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    border: 1px solid #d0e8d3;
+    display: inline-block;
+}
+
+.cards-grid {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    width: 100%;
+}
+
+.achievement-card {
+    background-color: #ffffff;
+    border-radius: 24px;
+    overflow: hidden;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid #e0e8e0;
+}
+
+.achievement-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+}
+
+.card-image-top {
+    background-color: #e8f5e9;
+    height: 190px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-bottom: 1px solid #d0e8d3;
+    position: relative;
+    overflow: hidden;
+}
+
+.top-bg-icon {
+    position: absolute;
+    width: 130px;
+    height: 130px;
+    opacity: 0.15;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.top-bg-icon svg {
+    width: 100%;
+    height: 100%;
+    stroke: #1b4332;
+}
+
+.achievement-card:hover .top-bg-icon {
+    transform: scale(1.1);
+    opacity: 0.22;
+}
+
+.top-title {
+    position: relative;
+    z-index: 2;
+    color: #1b4332;
+    font-weight: 800;
+    font-size: 20px;
+    letter-spacing: 0.5px;
+    text-shadow: 0 2px 5px rgba(255, 255, 255, 0.8);
+}
+
+.card-body {
+    padding: 35px 25px 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    flex-grow: 1;
+}
+
+.card-body h3 {
+    font-size: 21px;
+    color: #1b4332;
+    margin-bottom: 15px;
+    font-weight: 800;
+    line-height: 1.3;
+}
+
+.card-body p {
+    font-size: 15px;
+    color: #40514e;
+    line-height: 1.6;
+    margin-bottom: 25px;
+    flex-grow: 1;
+}
+
+/* Стили для кнопки "Подробнее" */
+.btn-more {
+    display: inline-block;
+    background-color: #2d6a4f; /* Темно-зеленый, как у тебя в дизайне */
+    color: #ffffff;
+    text-decoration: none;
+    padding: 12px 30px;
+    border-radius: 30px; /* Овальная форма */
+    font-weight: bold;
+    font-family: 'Nunito', sans-serif;
+    font-size: 16px;
+    margin-top: 20px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1); 
+    
+    /* Плавность */
+    transition: all 0.3s ease-in-out; 
+    will-change: transform;
+}
+
+.btn-more:hover {
+    background-color: #1b4332; /* Темнеет при наведении */
+    
+    /* Эффект "подлетания" */
+    transform: translateY(-5px) scale(1.05); 
+    
+    /* Усиливаем тень */
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3); 
+}.achievement-btn:hover {
+    background-color: #1b4332;
+    transform: scale(1.05);
+}
+
+@media (max-width: 900px) {
+    .cards-grid {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .achievement-card {
+        max-width: 400px;
+        width: 100%;
+    }
+    
+    .section-title {
+        font-size: 30px;
+        padding: 12px 30px;
+    }
+}
+/* Стили для кнопки "На главную" */
+.back-btn { 
+    display: inline-block; 
+    text-decoration: none; 
+    background-color: #d8f3dc;
+    color: #1b4332; 
+    padding: 10px 25px; 
+    border-radius: 30px; 
+    font-weight: bold; 
+    font-family: 'Nunito', sans-serif;
+    transition: all 0.3s ease; 
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.back-btn:hover { 
+    background-color: #b7e4c7; 
+    transform: scale(1.08);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.2); 
+}
